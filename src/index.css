@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+
+.logo{
+  font-family: "Pacifico", cursive;
+  font-weight: 900;
+  background-color: #dddddd;
+ 
+   
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE & Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.marquee-container {
+  width: 100%;
+  overflow: hidden;
+
+
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 50s linear infinite;
+}
+
+
+
+.marquee-track span {
+  white-space: nowrap;
+  padding-right: 50px;}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%); 
+  }
+}
